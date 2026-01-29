@@ -8,7 +8,7 @@
 
 **简易美观的博客文章封面生成器**
 
-![React](https://img.shields.io/badge/React-19.2.4-61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-5.8.2-3178C6) ![License](https://img.shields.io/badge/license-MIT-green)
+![React](https://img.shields.io/badge/React-19.2.4-61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-5.8.2-3178C6) ![License](https://img.shields.io/badge/license-MIT-green) ![Version](https://img.shields.io/github/v/release/zyk121381/Revelation-Cover)
 
 </div>
 
@@ -22,10 +22,12 @@ Revelation Cover 是一个基于 React + TypeScript + Vite 开发的博客文章
 ## 🎯 功能特性
 
 ### 🎨 模板库
+
 - **6种精美预设模板**：默认蓝、简约白、黑客风、复古风、节日红、迷幻紫
 - 一键切换，快速应用不同风格
 
 ### ✏️ 文字设置
+
 - **自定义主标题**：支持任意文字内容
 - **字体选择**：内置4种中文字体（默认黑体、快乐体、宋体、代码体）
 - **自定义字体上传**：支持 .ttf、.otf、.woff、.woff2 格式
@@ -33,6 +35,7 @@ Revelation Cover 是一个基于 React + TypeScript + Vite 开发的博客文章
 - **水印/开发者设置**：自定义水印内容及样式
 
 ### 🖼️ 图标/图片设置
+
 - **图片上传**：支持上传自定义图标或图片
 - **形状选择**：圆形、圆角、方形三种样式
 - **尺寸调节**：图标大小、旋转角度、垂直偏移、透明度
@@ -40,11 +43,13 @@ Revelation Cover 是一个基于 React + TypeScript + Vite 开发的博客文章
 - **阴影效果**：阴影大小、X/Y偏移、阴影颜色
 
 ### 🌅 背景设置
+
 - **背景颜色**：支持 HEX、RGB 等格式
 - **背景图片**：支持上传自定义背景图
 - **背景模糊**：0-50px 模糊度调节
 
 ### 🎲 其他功能
+
 - **随机配色**：一键生成随机配色方案
 - **实时预览**：所见即所得的编辑体验
 - **高清导出**：导出 1000x500 px 高清 PNG 图片

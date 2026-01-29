@@ -8,7 +8,7 @@
 
 **A Simple and Beautiful Blog Cover Generator**
 
-![React](https://img.shields.io/badge/React-19.2.4-61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-5.8.2-3178C6) ![License](https://img.shields.io/badge/license-MIT-green)
+![React](https://img.shields.io/badge/React-19.2.4-61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-5.8.2-3178C6) ![License](https://img.shields.io/badge/license-MIT-green) ![Version](https://img.shields.io/github/v/release/zyk121381/Revelation-Cover)
 
 </div>
 
@@ -22,10 +22,12 @@ Revelation Cover is a blog cover generator built with React + TypeScript + Vite.
 ## 🎯 Features
 
 ### 🎨 Template Library
+
 - **6 Exquisite Preset Templates**: Default Blue, Minimalist White, Hacker Style, Retro Style, Festival Red, Psychedelic Purple
 - One-click switch to quickly apply different styles
 
 ### ✏️ Text Settings
+
 - **Custom Title**: Support any text content
 - **Font Selection**: 4 built-in Chinese fonts (Default Sans, Happy Font, Serif, Mono)
 - **Custom Font Upload**: Support .ttf, .otf, .woff, .woff2 formats
@@ -33,6 +35,7 @@ Revelation Cover is a blog cover generator built with React + TypeScript + Vite.
 - **Watermark/Developer Settings**: Customize watermark content and style
 
 ### 🖼️ Icon/Image Settings
+
 - **Image Upload**: Support uploading custom icons or images
 - **Shape Selection**: Circle, rounded, square styles
 - **Size Adjustment**: Icon size, rotation angle, vertical offset, opacity
@@ -40,11 +43,13 @@ Revelation Cover is a blog cover generator built with React + TypeScript + Vite.
 - **Shadow Effects**: Shadow size, X/Y offset, shadow color
 
 ### 🌅 Background Settings
+
 - **Background Color**: Support HEX, RGB and other formats
 - **Background Image**: Support uploading custom background image
 - **Background Blur**: 0-50px blur adjustment
 
 ### 🎲 Other Features
+
 - **Random Color**: One-click generate random color scheme
 - **Real-time Preview**: WYSIWYG editing experience
 - **HD Export**: Export 1000x500 px high-quality PNG images
